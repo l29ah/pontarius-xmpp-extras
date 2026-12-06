@@ -31,7 +31,7 @@ library
     pontarius-xmpp >= 0.5 && < 0.6,
     data-default-class >= 0.2 && < 0.3,
     text >= 1.2 && < 2.2,
-    time >= 1.8 && < 1.15,
+    time >= 1.8 && < 1.16,
     xml-types >= 0.3 && < 0.4
   -- hs-source-dirs:
   default-language:    Haskell2010
