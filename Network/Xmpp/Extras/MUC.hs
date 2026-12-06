@@ -62,6 +62,7 @@ waitForResult jid sess = do
 	case pres of
 		Left p@(PresenceError {..})	| presenceErrorFrom == Just jid -> pure $ Left presenceErrorStanzaError
 						| otherwise -> waitForResult jid sess
+-- FIXME check for status code 110 as seen in https://xmpp.org/extensions/xep-0045.html#enter
 		Right p@(Presence{..})		| presenceFrom == Just jid -> pure $ Right presenceType
 						| otherwise -> waitForResult jid sess
 
